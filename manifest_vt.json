@@ -1,6 +1,6 @@
 {
  "name": "Vanilla Turbinado",
- "version": "1.6.2",
+ "version": "1.7.0",
  "mcVersion": "1.21.1",
  "neoforgeVersion": "21.1.267",
  "overridesSha1": "de92d0dda7ab4bd2188ec69e252877571fc84111",
@@ -870,6 +870,12 @@
    "slug": "3dskinlayers"
   },
   {
+   "arquivo": "skinrestorer-2.11.1+1.21-neoforge.jar",
+   "url": "https://cdn.modrinth.com/data/ghrZDhGW/versions/VW4OYPBP/skinrestorer-2.11.1%2B1.21-neoforge.jar",
+   "sha1": "1926e526d84143daab4afcc3bb109caa385261ae",
+   "slug": "skinrestorer"
+  },
+  {
    "arquivo": "sliceanddice-4.3.4-neoforge.jar",
    "url": "https://cdn.modrinth.com/data/GmjmRQ0A/versions/D6mQaFRW/sliceanddice-4.3.4-neoforge.jar",
    "sha1": "bfcb12d13465caf6743f200fbd755b72705011e4",
@@ -982,6 +988,12 @@
    "url": "https://cdn.modrinth.com/data/vRYk0bv7/versions/HY8Ybozd/trashslot-neoforge-1.21.1-21.1.11.jar",
    "sha1": "ce09d0128e6a7d225e731e1307f9c1deddac209a",
    "slug": "trashslot"
+  },
+  {
+   "arquivo": "trueuuid-1.3.0-neoforge-1.21.1.jar",
+   "url": "https://cdn.modrinth.com/data/fMgRLYNA/versions/drScPUP0/trueuuid-1.3.0-neoforge-1.21.1.jar",
+   "sha1": "0116f9abff0956ca48198f24c7cb23a083238d08",
+   "slug": "trueuuid"
   },
   {
    "arquivo": "twilightforest-1.21.1-4.8.3345-universal.jar",

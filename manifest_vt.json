@@ -1,9 +1,9 @@
 {
  "name": "Vanilla Turbinado",
- "version": "1.7.0",
+ "version": "1.7.1",
  "mcVersion": "1.21.1",
  "neoforgeVersion": "21.1.267",
- "overridesSha1": "de92d0dda7ab4bd2188ec69e252877571fc84111",
+ "overridesSha1": "b5d74d1eb5bc78512dea663394f057a666294290",
  "mods": [
   {
    "arquivo": "aaron-1.21.1-1.23.0-build.46.jar",
@@ -142,6 +142,18 @@
    "url": "https://cdn.modrinth.com/data/U6BUTZ7K/versions/RjHfHgSn/botanypots-neoforge-1.21.1-21.1.44.jar",
    "sha1": "fcb58dfa5f52819c85da40025fa50d0ddccbbb47",
    "slug": "botany-pots"
+  },
+  {
+   "arquivo": "botanypotsmystical-neoforge-1.21.1-21.1.12.jar",
+   "url": "https://cdn.modrinth.com/data/SaWFztxY/versions/ybz5bJVO/botanypotsmystical-neoforge-1.21.1-21.1.12.jar",
+   "sha1": "73ee9e944ddca5d70b9224d96d8208bd43cc4531",
+   "slug": "botany-pots-mystical-agriculture-compat"
+  },
+  {
+   "arquivo": "botanypotstiers-neoforge-1.21.1-7.0.11.jar",
+   "url": "https://cdn.modrinth.com/data/fvMhZPuf/versions/qcjQudsm/botanypotstiers-neoforge-1.21.1-7.0.11.jar",
+   "sha1": "005b8fffd048dd9cde902b127b7d2ed104634806",
+   "slug": "botany-pots-tiers"
   },
   {
    "arquivo": "buildinggadgets2-21.1.1.jar",
@@ -292,6 +304,12 @@
    "url": "https://cdn.modrinth.com/data/WEg59z5b/versions/1zt17WsC/defaultoptions-neoforge-1.21.1-21.1.8.jar",
    "sha1": "d682687ec41236092c5206a21e2ed34bdb7f6b79",
    "slug": "default-options"
+  },
+  {
+   "arquivo": "disenchanting_table-merged-1.21.1-5.0.2.jar",
+   "url": "https://cdn.modrinth.com/data/9BgYgXE4/versions/UzZnJKSR/disenchanting_table-merged-1.21.1-5.0.2.jar",
+   "sha1": "c054a8bef63addff4d4a9520ec4c7a915c3fc1d1",
+   "slug": "dis-enchanting-table"
   },
   {
    "arquivo": "DistantHorizons-3.3.2-1.21.1-fabric-neoforge.jar",
@@ -684,6 +702,12 @@
    "slug": "modonomicon"
   },
   {
+   "arquivo": "monolib-neoforge-1.21.1-4.1.2.jar",
+   "url": "https://cdn.modrinth.com/data/9leXt4A5/versions/YIL3k0PZ/monolib-neoforge-1.21.1-4.1.2.jar",
+   "sha1": "0bb1eb02b787cbf4a7caab91a8999cedc6ea4085",
+   "slug": "monolib"
+  },
+  {
    "arquivo": "moonlight-1.21.1-3.9.6-neoforge.jar",
    "url": "https://cdn.modrinth.com/data/twkfQtEc/versions/RPo9xKin/moonlight-1.21.1-3.9.6-neoforge.jar",
    "sha1": "4b60db30bca9e3d032146256ba7553834997ec32",
@@ -742,6 +766,12 @@
    "url": "https://cdn.modrinth.com/data/sbJh4AZw/versions/fIdAPPpW/occultism-1.21.1-neoforge-1.228.0.jar",
    "sha1": "fc022b11a2f023b5f217470e0707bf0ef76e8440",
    "slug": "occultism"
+  },
+  {
+   "arquivo": "ok_zoomer-neo-10.0.0-beta.15.jar",
+   "url": "https://cdn.modrinth.com/data/aXf2OSFU/versions/byiGSVuQ/ok_zoomer-neo-10.0.0-beta.15.jar",
+   "sha1": "5369f0e28e93230d04c026cb31ef4d364799ad77",
+   "slug": "ok-zoomer"
   },
   {
    "arquivo": "open-parties-and-claims-neoforge-1.21.1-0.34.1.jar",

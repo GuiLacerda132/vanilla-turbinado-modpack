@@ -1,6 +1,6 @@
 {
  "name": "Vanilla Turbinado",
- "version": "1.7.1",
+ "version": "1.7.2",
  "mcVersion": "1.21.1",
  "neoforgeVersion": "21.1.267",
  "overridesSha1": "b5d74d1eb5bc78512dea663394f057a666294290",
@@ -154,6 +154,12 @@
    "url": "https://cdn.modrinth.com/data/fvMhZPuf/versions/qcjQudsm/botanypotstiers-neoforge-1.21.1-7.0.11.jar",
    "sha1": "005b8fffd048dd9cde902b127b7d2ed104634806",
    "slug": "botany-pots-tiers"
+  },
+  {
+   "arquivo": "botanytrees-neoforge-1.21.1-21.1.7.jar",
+   "url": "https://cdn.modrinth.com/data/mvs7RoIW/versions/aKBCDOy9/botanytrees-neoforge-1.21.1-21.1.7.jar",
+   "sha1": "9ed861d8a2405cfa75a9ef677f9d99eb5deed73f",
+   "slug": "botany-trees"
   },
   {
    "arquivo": "buildinggadgets2-21.1.1.jar",
@@ -562,6 +568,12 @@
    "url": "https://cdn.modrinth.com/data/kB56GtWA/versions/Avs9oGLn/JustEnoughProfessions-neoforge-1.21.1-4.0.5.jar",
    "sha1": "b97a7420738c2ac020ad15e8f6ac472aad288af2",
    "slug": "just-enough-professions-jep"
+  },
+  {
+   "arquivo": "JustEnoughResources-NeoForge-1.21.1-1.6.0.57.jar",
+   "url": "https://cdn.modrinth.com/data/uEfK2CXF/versions/A2G7NFcD/JustEnoughResources-NeoForge-1.21.1-1.6.0.57.jar",
+   "sha1": "f1826764b265e48d6705c223ccdf1e48cddc2a97",
+   "slug": "just-enough-resources-jer"
   },
   {
    "arquivo": "kotlinforforge-5.13.0-all.jar",
